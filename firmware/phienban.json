@@ -37,13 +37,13 @@
                                   "kichThuoc":  635056
                               },
                     "Pressure":  {
-                                     "phienBan":  2,
-                                     "ngay":  "28/11/2026",
-                                     "ghiChu":  "Sua tu tat nguon",
+                                     "phienBan":  3,
+                                     "ngay":  "11/12/2026",
+                                     "ghiChu":  "Sua hien thi kPa, hieu chinh dau am",
                                      "kieu":  "esp32",
-                                     "url":  "https://ninhlhpnd.github.io/mview-capnhat/firmware/Pressure-2.bin",
-                                     "sha256":  "78c83e11e779dc51b49780dd6a0c4709864e5b8389f0945df2efb47080f4bca5",
-                                     "kichThuoc":  653248
+                                     "url":  "https://ninhlhpnd.github.io/mview-capnhat/firmware/Pressure-3.bin",
+                                     "sha256":  "ac312b5cf59cc27a3868c14e1e4b6e73f91932c91c1aad147ca3384780bcd32a",
+                                     "kichThuoc":  653168
                                  },
                     "CO2\u0026ENV":  {
                                          "phienBan":  2,
